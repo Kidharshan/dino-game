@@ -1,0 +1,79 @@
+
+body {
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    margin: 0;
+    background-color: #f7f7f7;
+    font-family: 'Courier New', monospace; 
+}
+
+#game-container {
+    width: 600px;
+    height: 150px;
+    border-bottom: 3px solid #333; 
+    position: relative; 
+    overflow: hidden; 
+    background-color: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+
+#dino {
+    width: 44px; 
+    height: 47px; 
+    background-image: url('dino_sprites.svg'); 
+    background-size: auto 47px;
+    background-position: 0px 0px; 
+    position: absolute;
+    bottom: 0px; 
+    left: 20px;
+    image-rendering: pixelated; 
+}
+
+
+#obstacle {
+    width: 25px; 
+    height: 45px;
+    background-image: url('cactus.jpg'); 
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center bottom; 
+    position: absolute;
+    bottom: 0px; 
+}
+
+
+#score {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 1.5em;
+    color: #333;
+    z-index: 5; 
+}
+
+
+#game-over {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none; 
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #e74c3c;
+    background-color: rgba(255, 255, 255, 0.9);
+    z-index: 10;
+}
+
+#game-over p {
+    font-size: 0.8em;
+    margin-top: 10px;
+    color: #555;
+}
